@@ -1,0 +1,1 @@
+ Program that multiplies two matrices of 32-bit floating point numbers on a GPU. Given matrix A of dimensions MxN and matrix B of dimensions NxK,compute the product matrix C= AxB, which will have dimensions MxK. All matrices are stored in row-major format.
